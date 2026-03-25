@@ -1,0 +1,14 @@
+# Disable PHP execution in uploads folder
+<FilesMatch "\.(php|php3|php4|phtml)$">
+    Deny from all
+</FilesMatch>
+
+# Disable script execution
+<FilesMatch "\.(pl|py|jsp|asp|html|htm|shtml|sh|cgi)$">
+    Deny from all
+</FilesMatch>
+
+# Force download instead of execution
+<FilesMatch "\.(exe|exe|dll|bat|cmd)$">
+    Deny from all
+</FilesMatch>
